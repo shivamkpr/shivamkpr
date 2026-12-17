@@ -8,6 +8,7 @@ I build and run AI agent systems in my own time. I manage them like a product: e
 
 | Repo | What it shows |
 |---|---|
+| [Decision Desk](https://github.com/shivamkpr/decision-desk) | [Try the demo](https://shivamkpr.github.io/decision-desk/). Decide what a fictional pottery studio should build next. [Inspect a classifier mistake](https://shivamkpr.github.io/decision-desk/#evaluation) and see why filtering it out also hides two useful suggestions. |
 | [ai-workflows](https://github.com/shivamkpr/ai-workflows) | How I run AI agents as a system: a nightly job that files what my AI sessions learned, search over my own notes with a benchmark that keeps it honest, model choice by evaluation, and multi-agent review. Written as case studies, with the numbers and the failures. |
 | [claude-skills](https://github.com/shivamkpr/claude-skills) | Skills and subagents I designed for Claude Code. Claude Code wrote most of the text under my direction. Several keep the dated rules I added after a run failed. |
 | [apollo-paints](https://github.com/shivamkpr/apollo-paints) | A live catalog site for an industrial paint maker, [apollopaintsglobal.com](https://apollopaintsglobal.com). First screens from Google Stitch, the React app generated in Google AI Studio and adapted with Claude, served from Cloudflare Workers. |
