@@ -9,6 +9,7 @@ I build and run AI agent systems in my own time. I manage them like a product: e
 | Repo | What it shows |
 |---|---|
 | [Decision Desk](https://github.com/shivamkpr/decision-desk) | [Try the demo](https://shivamkpr.github.io/decision-desk/). Decide what a fictional pottery studio should build next. [Inspect a classifier mistake](https://shivamkpr.github.io/decision-desk/#evaluation) and see why filtering it out also hides two useful suggestions. |
+| [Checkout Lab](https://github.com/shivamkpr/checkout-lab) | [Try the demo](https://shivamkpr.github.io/checkout-lab/). A fictional record store tests a faster checkout. Banks approved 95% of payment attempts in both groups, yet the new version took 1,900 fewer orders. Find where they went, then decide whether to roll it out. |
 | [ai-workflows](https://github.com/shivamkpr/ai-workflows) | How I run AI agents as a system: a nightly job that files what my AI sessions learned, search over my own notes with a benchmark that keeps it honest, model choice by evaluation, and multi-agent review. Written as case studies, with the numbers and the failures. |
 | [claude-skills](https://github.com/shivamkpr/claude-skills) | Skills and subagents I designed for Claude Code. Claude Code wrote most of the text under my direction. Several keep the dated rules I added after a run failed. |
 | [apollo-paints](https://github.com/shivamkpr/apollo-paints) | A live catalog site for an industrial paint maker, [apollopaintsglobal.com](https://apollopaintsglobal.com). First screens from Google Stitch, the React app generated in Google AI Studio and adapted with Claude, served from Cloudflare Workers. |
@@ -24,9 +25,9 @@ I build and run AI agent systems in my own time. I manage them like a product: e
 
 ## About me
 
-- Product Manager at Microsoft since 2021. Platform and AI products.
+- Product Manager at Microsoft, 2021–2026. Platform and AI products.
 - MBA from IIM Calcutta. B.Tech in Computer Engineering from DTU.
 - I write on [Medium](https://medium.com/@shivamkpr).
 - [LinkedIn](https://www.linkedin.com/in/shivamkapoor1607)
 
-<sub>These are personal projects, built on my own time with my own tools. Views are my own.</sub>
+<sub>These are personal projects, built on my own time. Views are my own.</sub>
